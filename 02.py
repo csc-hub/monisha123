@@ -1,6 +1,8 @@
 a=int(input("enter a value: "))
 b=int(input("enter b value: "))
 c=int(input("enter c value: "))
+d=a+b
+print("D value is:",d)
 if(a>b) and (a>c):
     print("A is greater")
 if(b>a) and (b>c):
